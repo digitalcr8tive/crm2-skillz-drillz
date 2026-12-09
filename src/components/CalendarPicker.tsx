@@ -50,7 +50,7 @@ export function CalendarPicker({ slots, selectedId, onSelect }: Props) {
         <strong>{monthLabel.format(month)}</strong>
         <button type="button" onClick={() => changeMonth(1)} aria-label="Next month">→</button>
       </div>
-      <p>Monday–Thursday · 3–7 p.m. Central · One-hour sessions</p>
+      <p>Monday, Tuesday, and Thursday · 3–7 p.m. Central · One-hour sessions</p>
       <div className="calendar-legend"><span><i className="calendar-key calendar-key--open" /> Open</span><span><i className="calendar-key calendar-key--closed" /> No training</span></div>
       <div className="calendar-weekdays" aria-hidden="true">
         {['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map((day) => <span key={day}>{day}</span>)}
